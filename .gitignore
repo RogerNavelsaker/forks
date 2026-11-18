@@ -4,3 +4,6 @@
 !.envrc
 !*.code-workspace
 !README.md
+!devenv.nix
+!devenv.yaml
+!devenv.lock
