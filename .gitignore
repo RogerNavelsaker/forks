@@ -7,3 +7,5 @@
 !devenv.nix
 !devenv.yaml
 !devenv.lock
+.devenv/
+.direnv/
